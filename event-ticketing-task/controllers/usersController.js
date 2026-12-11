@@ -41,6 +41,13 @@ export const updateUser=(req,res)=>{
      if(!user){
         return res.status(404).json({error:'No user!'})
     }
+    if(newName){
+        user.name=newName
+    }
+    if(NewEmail){
+        user.email=NewEmail
+    }
+    return res.json(users)
 
 }
 //delete user
