@@ -60,7 +60,7 @@ export  const deleteEvent=(req,res)=>{
     if(eventIndex===-1){
         return res.status(404).json({error:'Event not found!'})
     }
-    const deletedEvent=events.splice(userIndex,1)
+    const deletedEvent=events.splice(eventIndex,1)
 
     return res.json({
         message:'Event Deleted Successfully',
