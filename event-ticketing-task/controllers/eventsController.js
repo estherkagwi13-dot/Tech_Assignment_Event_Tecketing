@@ -1,7 +1,7 @@
 import database from '../database.js'
 import databse from  '../database.js'
 const events=database.events
-let nextId=Math.max(...users.map((u)=>u.id))+1
+let nextId=Math.max(...events.map((u)=>u.id))+1
 
 //get all events
 export const getAllEvents=(req,res)=>{
